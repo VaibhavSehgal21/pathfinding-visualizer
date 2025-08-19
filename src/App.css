@@ -1,4 +1,4 @@
-.App {
+/* .App {
   text-align: center;
 }
 
@@ -28,6 +28,9 @@
   color: #61dafb;
 }
 
+
+
+
 @keyframes App-logo-spin {
   from {
     transform: rotate(0deg);
@@ -35,4 +38,49 @@
   to {
     transform: rotate(360deg);
   }
+}
+ */
+
+/* App.css */
+
+/* Animation for visited nodes */
+@keyframes visitedAnimation {
+  0% {
+    background-color: #60a5fa; /* blue-400 */
+    transform: scale(0.6);
+    border-radius: 50%;
+  }
+  50% {
+    background-color: #3b82f6; /* blue-500 */
+    transform: scale(1.2);
+  }
+  100% {
+    background-color: #2563eb; /* blue-600 */
+    transform: scale(1);
+    border-radius: 0;
+  }
+}
+
+.node-visited {
+  animation: visitedAnimation 0.5s ease forwards;
+}
+
+/* Animation for shortest path nodes */
+@keyframes pathAnimation {
+  0% {
+    background-color: #facc15; /* yellow-400 */
+    box-shadow: 0 0 5px #facc15;
+  }
+  50% {
+    background-color: #eab308; /* yellow-500 */
+    box-shadow: 0 0 15px #eab308;
+  }
+  100% {
+    background-color: #ca8a04; /* yellow-600 */
+    box-shadow: 0 0 10px #ca8a04;
+  }
+}
+
+.node-shortest-path {
+  animation: pathAnimation 0.8s ease-in-out forwards;
 }
